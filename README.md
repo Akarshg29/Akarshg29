@@ -1,5 +1,36 @@
-# 💫 About Me:
-I’m currently working on<br>- Designing and deploying end-to-end voice AI agents for sales, support, and lead qualification, aligned tightly to business SOPs and real-world constraints<br>- Architecting production prompt systems with fallback handling, disqualification logic, callback orchestration, and contextual call summaries for real-time voice conversations<br>- Driving quality and reliability through evaluation matrices (hallucination, relevance, tone, workflow accuracy), failure analysis, and rapid iteration cycles<br><br>I’m looking to collaborate on<br>- Building scalable voice agent architectures that connect product goals, conversation design, and model/tool constraints into shippable systems<br>- Evaluation-led development: structured test suites, regression checks, and measurement frameworks for conversational AI performance<br>- Multilingual voice experiences that remain natural, consistent, and safe under noisy, real-time user inputs<br><br>I’m looking for help with<br>- Strengthening end-to-end experimentation workflows for voice agents (prompt versioning, faster iteration, cleaner release cycles)<br>- Improving measurement of business impact from call automation (what to track, how to define success, how to connect it to iteration)<br>- Designing more robust safety and guardrail strategies that reduce failure modes without hurting conversation quality<br><br>I’m currently learning<br>- Applied conversational AI architecture for voice-first systems, with focus on reliability, latency-aware behavior, and user experience<br>- Practical evaluation methods for voice agents: rubric design, matrix-based audits, and debugging patterns that generalize across domains<br>- Cloud and deployment fundamentals to better support production-grade agent delivery (Google Cloud, Kubernetes foundations)<br><br>Ask me about<br>- Voice AI agent workflows: SOP mapping, state handling, fallback strategies, and high-clarity conversation design<br>- Prompt systems that produce structured, analytics-ready outputs (summaries, dispositions, outcomes) for real deployments<br>- Evaluation matrices for reliability (hallucination, tone, relevance, workflow correctness) and how to use them to ship better agents<br><br>Fun fact<br>- I started in audio data curation and annotation for LLM and TTS systems, which shaped how I design voice interactions that sound natural and behave predictably<br>
+I'm currently working on
+
+Designing and owning agentic AI voice products end to end for major fintech and BFSI clients including Aditya Birla Capital, ICICI, L&T Finance, Myntra, and IndiGo across live global deployments
+Building a new DSL prompting style that combines JSON structure, coding logic, and natural language, delivering better agent understanding, cleaner tool call logic, and significantly reduced token size across LLM models
+Architecting production prompt systems with intent routing, fallback handling, disqualification logic, multilingual support, and contextual call summaries for real-time voice conversations
+
+I'm looking to collaborate on
+
+Scalable voice agent architectures that connect product goals, conversation design, and model constraints into shippable systems
+Evaluation-led development: structured test suites, regression checks, and measurement frameworks for conversational AI
+Multilingual voice experiences that remain natural, consistent, and safe under noisy real-world conditions
+
+I'm looking for help with
+
+Prompt versioning workflows and faster iteration cycles for production voice agents
+Measuring real business impact from call automation and connecting it back to prompt iteration
+Designing robust safety and guardrail strategies that reduce failure modes without hurting conversation quality
+
+I'm currently learning
+
+DSL and structured prompting approaches that reduce complexity while improving LLM reliability across model switches
+Practical evaluation methods for voice agents including rubric design, matrix-based audits, and debugging patterns
+Cloud and deployment fundamentals to better support production-grade agent delivery
+
+Ask me about
+
+Voice AI agent workflows, SOP mapping, state handling, intent routing, and high-clarity conversation design
+Prompt systems that produce structured, analytics-ready outputs for real deployments
+Evaluation frameworks for hallucination, tone, relevance, and workflow correctness
+DSL prompting and how it compares to traditional XML or natural language prompt styles
+
+Fun fact
+I started as a founding prompt engineer at one of India's best voice AI startups, and today the agents I have built are live, handling thousands of real calls daily for some of India's biggest brands.
 
 
 ## 🌐 Socials:
