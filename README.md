@@ -1,7 +1,7 @@
 # 💫 About Me:
 I'm currently working on
 
-- Designing and owning agentic AI voice products end to end for major fintech and BFSI clients including Aditya Birla Capital, ICICI, L&T Finance, Myntra, and IndiGo across live global deployments
+- Designing and owning agentic AI voice products end to end for major fintech and BFSI clients across live global deployments
 - Building a new DSL prompting style that combines JSON structure, coding logic, and natural language, delivering better agent understanding, cleaner tool call logic, and significantly reduced token size across LLM models
 - Architecting production prompt systems with intent routing, fallback handling, disqualification logic, multilingual support, and contextual call summaries for real-time voice conversations
 
