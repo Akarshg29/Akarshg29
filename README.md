@@ -1,18 +1,18 @@
 # Hi, I'm Akarsh Gupta 👋
-### AI Product Builder · Voice & Conversational AI · Agentic Systems
+### AI Product Builder · AI Agents & LLM Systems · Conversational AI
 
-> I build AI agents that actually work in production — not demos. At **Nurix AI**, I take fintech/BFSI problems end to end: framing the problem, designing the product, and building the **agent skills and automated workflows** that ship and stay reliable at scale.
+> I build AI agents that actually work in production — not demos. At **NuPlay AI**, I take fintech/BFSI problems end to end: framing the problem, designing the product, and building the **agent skills and automated workflows** that ship and stay reliable at scale.
 
 ---
 
 ### 🚀 What I'm working on
-- **Owning agentic AI voice products end to end** for major fintech & BFSI clients — live across global deployments
+- **Owning agentic AI products end to end** for major fintech & BFSI clients — live across global deployments
 - Building **agent skills and automated workflows** that complete complex, compliance-heavy processes autonomously — intent routing, tool-call logic, fallback & disqualification handling, multilingual support, and contextual call summaries
-- Designing a **DSL prompting style** that blends JSON structure, coding logic, and natural language — for sharper agent understanding, cleaner tool-call logic, and significantly smaller token footprints across LLMs
-- Treating **cost & latency as product features** — I'm a **named inventor on a patented, model-agnostic prompting method** that cuts agent cost **40–50%** while reducing hallucination, with no per-model rework
+- Building **multi-agent systems** that work together across voice, chat and WhatsApp, with the routing, guardrails and escalation paths that keep behaviour predictable
+- Treating **cost & latency as product constraints** — optimizing prompt and context design so agents stay fast and affordable at production scale
 
 ### 🧠 What I can help with / collaborate on
-- **Scalable voice-agent architectures** that connect product goals, conversation design, and model constraints into shippable systems
+- **Scalable agent architectures** that connect product goals, conversation design, and model constraints into shippable systems
 - **Evaluation-led development** — rubric design, structured test suites, regression checks, and measurement frameworks for hallucination, tone, relevance, and workflow correctness
 - **Safety & guardrail strategies** that cut failure modes without hurting conversation quality
 - **Multilingual voice** that stays natural, consistent, and safe under noisy, real-world conditions
@@ -21,15 +21,15 @@
 - Voice AI agent workflows, SOP mapping, state handling, intent routing, and high-clarity conversation design
 - Prompt systems that produce structured, analytics-ready outputs for real deployments
 - Evaluation frameworks for hallucination, tone, relevance, and workflow correctness
-- **DSL prompting** — and how it compares to traditional XML or natural-language prompt styles
+- Multi-agent orchestration, routing, and human handoff design
 
 ### 🌱 Currently exploring
-- Structured / DSL prompting that reduces complexity while improving reliability across model switches
+- Agentic workflow patterns and tool-use reliability across different model providers
 - Production-grade evaluation methods for voice agents — matrix audits, debugging patterns, rubric design
 - Cloud & deployment fundamentals for production-grade agent delivery
 
 ### ⚡ Fun fact
-I joined one of India's best AI first startups — and the agents I've built are live today, handling **thousands of real calls daily** for some of India's biggest brands.
+I joined one of India's leading AI-first startups, and the agents I've built are live today, handling **thousands of real conversations daily** for large enterprises across fintech, BFSI and insurance.
 
 ---
 
@@ -65,7 +65,7 @@ I joined one of India's best AI first startups — and the agents I've built are
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
 ![Chain-of-Thought](https://img.shields.io/badge/Chain--of--Thought-000000?style=for-the-badge&logo=openai&logoColor=white)
 ![Few-Shot Learning](https://img.shields.io/badge/Few--Shot%20Learning-412991?style=for-the-badge&logo=openai&logoColor=white)
-![DSL Prompting](https://img.shields.io/badge/DSL%20Prompting-FF6C37?style=for-the-badge&logo=json&logoColor=white)
+![Context Engineering](https://img.shields.io/badge/Context%20Engineering-FF6C37?style=for-the-badge&logo=openai&logoColor=white)
 
 **Voice / Conversational AI**
 
